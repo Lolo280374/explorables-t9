@@ -1,0 +1,436 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+Bhai+2:wght@400..800&display=swap');
+
+*{
+    font-family: 'Baloo Bhai 2', sans-serif;
+}
+
+h1, h2{
+    text-align: center;
+}
+
+.header {
+	background-color: #e4f5ff;
+	border-bottom: 1px solid #ccc;
+    padding-bottom: 1em;
+}
+
+.header h1, h2 {
+	margin: 0;
+	padding: 16px 15px 0px 0px;
+	letter-spacing: .05em;
+	color: #888;
+	text-align: center;
+}
+
+.footer {
+	width: 100%;
+	margin-top: 4em;
+	padding-top: 0em;
+	background-color: #ecd50a4f;
+	color: #000000;
+	text-align: center;
+	font-size: 10.5pt;
+	border-top: 1px solid #000000;
+	border-bottom: 1px solid #ffffff;
+}
+
+.footer p {
+	margin: 1.5em;
+}
+
+.footer a {
+	font-weight: 500;
+}
+
+img{
+    width: 400px
+}
+
+#q-box,
+#t-box,
+#jp-box {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 900px;
+    margin: 0.75rem auto 0;
+    padding: 0.8rem 1rem;
+    font-size: 1rem;
+    color: #234;
+    background: #ffffff;
+    border: 1px solid #cfe6f2;
+    border-radius: 12px;
+    outline: none;
+    cursor: default;
+}
+
+#q-box:focus,
+#t-box:focus,
+#jp-box:focus {
+    border-color: #7cbfe6;
+    box-shadow: 0 0 0 3px rgba(124, 191, 230, 0.25);
+}
+
+.keyboards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+    align-items: flex-start;
+    max-width: 880px;
+    margin: 1rem auto;
+    text-align: left;
+}
+
+.keyboard-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    flex: 1 1 420px;
+    max-width: 520px;
+}
+
+.keyboard-panel.t9-panel {
+    flex: 0 1 300px;
+    max-width: 300px;
+}
+
+.kb-title {
+    display: block;
+    text-align: center;
+    font-weight: 600;
+}
+
+.kb {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+.kb-row {
+    display: flex;
+    gap: 4px;
+    justify-content: center;
+}
+
+.key {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1 1 0;
+    min-width: 0;
+    height: 40px;
+    padding: 0 4px;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 400;
+    color: #222;
+    background: #eeeeee;
+    border: 1px solid #bbbbbb;
+    border-radius: 3px;
+    cursor: pointer;
+    touch-action: manipulation;
+}
+
+.key:active {
+    background: #cccccc;
+}
+
+.key:focus-visible {
+    outline: 2px solid #333333;
+    outline-offset: 1px;
+}
+
+.key-fn {
+    flex-grow: 1.5;
+    background: #dddddd;
+}
+
+.key-fn.is-active {
+    background: #aaaaaa;
+}
+
+.key-backspace {
+    flex-grow: 1.5;
+}
+
+.key-space {
+    flex-grow: 4;
+    font-size: 0.85rem;
+}
+
+.t9-display {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 36px;
+    padding: 0.2rem 0.5rem;
+    box-sizing: border-box;
+    font-size: 1rem;
+    background: #ffffff;
+    border: 1px solid #bbbbbb;
+    border-radius: 3px;
+}
+
+.t9-kb .key {
+    flex-direction: column;
+    gap: 1px;
+    height: 52px;
+    line-height: 1.05;
+}
+
+.t9-kb .key-fn {
+    flex-grow: 1;
+}
+
+.t9-digit {
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.1;
+}
+
+.t9-letters {
+    font-size: 0.6rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #555555;
+}
+
+.keyboard-panel.jp-panel {
+    flex: 0 1 400px;
+    max-width: 400px;
+}
+
+.jp-kb {
+    display: block;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+.jp-page {
+    display: grid;
+    grid-template-columns: 0.85fr 1fr 1fr 1fr 0.85fr;
+    gap: 4px;
+}
+
+.jp-page.is-hidden {
+    display: none;
+}
+
+.jp-kb .key {
+    height: 66px;
+    padding: 1px;
+    font-family: 'Baloo Bhai 2', 'Yu Gothic', 'Meiryo', 'Hiragino Sans', 'Noto Sans JP', sans-serif;
+}
+
+.jp-kb .key-fn {
+    flex-grow: 0;
+    font-size: 0.9rem;
+}
+
+.jp-kb .jp-fn-icon {
+    font-size: 1.4rem;
+}
+
+.jp-kb .jp-space {
+    font-size: 1.8rem;
+    line-height: 0.5;
+}
+
+.jp-kb .jp-fn-small {
+    font-size: 0.82rem;
+}
+
+.jp-kb .jp-plain {
+    font-size: 1.05rem;
+    font-weight: 600;
+}
+
+.jp-kb .jp-emoji {
+    font-size: 1.15rem;
+}
+
+.jp-key {
+    display: grid;
+    grid-template-columns: 1fr 1.25fr 1fr;
+    grid-template-rows: 1fr 1.5fr 1fr;
+    align-items: center;
+    justify-items: center;
+    padding: 2px 1px;
+    line-height: 1;
+    touch-action: none;
+}
+
+.jp-center {
+    grid-area: 2 / 2;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.jp-sub {
+    font-size: 0.62rem;
+    color: #555555;
+}
+
+.jp-up {
+    grid-area: 1 / 2;
+}
+
+.jp-left {
+    grid-area: 2 / 1;
+}
+
+.jp-right {
+    grid-area: 2 / 3;
+}
+
+.jp-down {
+    grid-area: 3 / 2;
+}
+
+.jp-modifier .jp-center {
+    font-size: 0.95rem;
+}
+
+.jp-key[data-dir="up"] .jp-up,
+.jp-key[data-dir="left"] .jp-left,
+.jp-key[data-dir="right"] .jp-right,
+.jp-key[data-dir="down"] .jp-down,
+.jp-key[data-dir="center"] .jp-center {
+    background: #999999;
+    border-radius: 2px;
+    color: #ffffff;
+}
+
+.jp-layout {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0.75rem auto 1.5rem;
+    padding: 0 1.5rem;
+}
+
+.jp-chart-figure {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    flex: 0 0 400px;
+    max-width: 100%;
+    margin: 0;
+}
+
+.jp-chart {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+}
+
+.jp-chart-source {
+    font-size: 0.65rem;
+    line-height: 1.25;
+    color: #777777;
+    text-align: left;
+}
+
+.jp-stack {
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+.jp-stack > p {
+    margin: 0 0 0.25rem;
+}
+
+.jp-stack .keyboard-panel.jp-panel {
+    margin: 0.75rem auto 0;
+}
+
+@media (max-width: 900px) {
+    .jp-layout {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .jp-chart-figure {
+        flex: none;
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .jp-stack {
+        flex: none;
+        width: 100%;
+        max-width: 400px;
+    }
+}
+
+.phone-kb-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    max-width: 100%;
+    margin: 1rem auto;
+}
+
+.phone-kb-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    flex: 0 1 400px;
+    width: 400px;
+    max-width: 100%;
+    margin: 0;
+}
+
+.phone-kb-row img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 800px) {
+    .phone-kb-row {
+        flex-wrap: wrap;
+    }
+}
+
+.predictive-gif {
+    display: block;
+    width: 800px;
+    max-width: 100%;
+    height: auto;
+    margin: 1rem auto 0.35rem;
+}
+
+.predictive-source {
+    display: block;
+    width: 800px;
+    max-width: 100%;
+    margin: 0 auto 1rem;
+}
+
+.ntt-figure {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    width: 50%;
+    max-width: 1500px;
+    margin: 1rem auto;
+}
+
+.ntt-chart {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+}

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>facts about the T9 keyboard</title>
+</head>
+<body>
+    <div class="header">
+        <h2>how can a 9 letter keyboard serve a full language?</h2>
+        <h1>the point of view of Japan</h1>
+	</div>
+
+    <h3>unit 1 - what's a t9 keyboard?</h3>
+    <p>let's start by the basics. what IS a t9 keyboard? a T9 keyboard, also known as predictive text, is a keyboard technology that is based around a 3x4 numeric numpad, and that guesses the word you're trying to enter press per letter (using a simple local dictionary database).
+        the point for it is to make typing faster, and it became the standard for flip phones at the time because it was the fastest way to get a keyboard on a small flip phone and to make typing efficient. however, it clearly dissapeared in 2007 with the release of the iPhone, making it a relic of the past future generations will never experience. this is pretty much how it would work with a predictive algorithm attached to it:
+        <img class="predictive-gif" src="predictive.gif" alt="a custom made T9 keyboard using predictive algorithms">
+        <span class="predictive-source jp-chart-source">source: Sadistic One-Handed Keypad Lets You Type on a Computer Using T9 Predictive Text Like It's 1999 - Gizmodo</span>
+        however, one country hasn't given up on T9. that one is japan. japanese people still use T9 keyboards daily especially on phones, and all of their generations know about it! we'll therefore see why haven't they moved on, and how can a simple 3x4 grid serve a full language like Japanese? because yeah, it would be fair to assume a regular QWERTY keyboard like most countries have would be easier.
+    </p>
+
+    <h3>unit 2 - a more global note</h3>
+    <p>with that in mind, it's important to consider the impact of the T9 keyboard! or rather the one it had. the T9 keyboard was the standard medium for typing on phones all until the iPhone launched in 2007. it's all brand new "full style" keyboard really set an industry standard everyone would follow in the upcoming years, and flip phones, the main product that would see T9 keyboards would slowly get remplaced by smartphones: killing the T9 altogether. for example, Nokia, Samsung, or even Motorola
+        were the most famous brands with T9 keyboards, and after their transition to being smartphone focused, they all lost the T9 keyboard and followed the trend.
+        <br>we can however see a new uprise in flip phones these years, especially ones running Android: these ones do have a T9 keyboard! and it is also important to note that Japanese people still kept the T9 design, even on modern smartphones as it is implemented in both iOS and Android, or recent flip phones of the country.
+        you can also download thirdparty T9 style keyboards on apps like F-Droid to try to mimick the style!
+    </p>
+
+    <div class="phone-kb-row">
+        <figure class="phone-kb-item">
+            <img class="recent-flip" src="recent-flip.png" alt="a recent japanese flip phone running Android">
+            <figcaption class="jp-chart-source">source: KYOCERA 701KC DIGNO KEITAI 2 - eBay</figcaption>
+        </figure>
+        <figure class="phone-kb-item">
+            <img class="jp-ios-kb" src="jp-ios-kb.png" alt="the japanese T9 style keyboard on iOS">
+            <figcaption class="jp-chart-source">source: How to Use a Japanese Keyboard - FlexiClasses</figcaption>
+        </figure>
+        <figure class="phone-kb-item">
+            <img class="t9-android-kb" src="t9-android-kb.png" alt="a T9 english keyboard on Android">
+            <figcaption class="jp-chart-source">source: a T9 keyboard recreation project for Android - TT9 on F-Droid</figcaption>
+        </figure>
+    </div>
+
+    <h3>unit 3 - the architecture of the japanese language</h3>
+    <p>the japanese language in itself is quite a complicated one. whereas in latin-alphabet languages we only have letters from a to z, japanese is considered one of the hardest languages to learn due to its quite unique character system.
+        it is spread across three categories: hiragana, katakana, and kanji. hiragana and katakana are both composed of 46 basic characters (71 with diacritics), made to represent sounds (as they are phonetic alphabets), whereas kanji is meaning-based with logograms as characters, with a whopping total of around 50,000 of them (though only about 2,136 are actually needed in daily life).
+        you might therefore think "wait, but how can you make 50,000 characters fit on a god damn keyboard??" and that'd be a good question! on phones, the answer to that would be the 12-key flick keyboard—which looks just like an old T9 keypad, except you swipe in different directions to pick the sound, paired with heavy predictive text.
+        on computers (and some phones), japanese people use normal QWERTY keyboards, which also predict the word you are trying to say through an IME (input method editor), basically a built-in tool that converts phonetic typing into difficult characters like kanji using dictionary-based suggestions.
+        with all that said, take a look at this!
+    </p>
+
+    <div class="jp-layout">
+        <figure class="jp-chart-figure">
+            <img class="jp-chart" src="hira-kata-board.png" alt="hiragana and katakana chart">
+            <figcaption class="jp-chart-source">source: Matt Baker at UsefulCharts - Pinterest</figcaption>
+        </figure>
+        <div class="jp-stack">
+            <p>notice anything similar? every character in this chart is based from the same 5 characters, being 'a', 'e', 'i', 'o', and 'u'. that is because every japanese word emerges
+                from these same 5 characters, making it therefore much more interesting and natural to use a T9 alike keyboard for their language: you only have the 5 base characters on the keyboard, and then you flick to make your word by combining the other characters!
+                <br>okay. i'm aware this might not be very easy to understand. i'm gonna give you an example! i'm gonna want you to write the japanese for 'Hello', being 'konnichiwa' (こんにちは).
+                <br><br>to do that, you're gonna flick the 2 key downwards, the 0 key upwards, the 5 key left, the 4 key left, and the 6 key in the center. got the hang of it? 
+            </p>
+
+            <input type="text" id="jp-box" name="jp-box" placeholder="text will go here">
+            <span class="keyboard-panel jp-panel">
+                <span class="kb-title">japanese T9 keyboard</span>
+                <span class="kb jp-kb" id="jp-kb" role="group" aria-label="japanese T9 keyboard"></span>
+            </span>
+        </div>
+    </div>
+
+    <h3>unit 4 - is that even usable?</h3>
+    <p>whilst you might think this dated tech is unusable and serves no purpose, it actually has quite some! due to it's very small keyset, it makes it easier to tap the wrong key, and muscle memory can be stronger on a T9 than a regular QWERTY keyboard.
+        veterans and people that have actual experience using it may also actually type, in some scenarios, faster on a T9 than a regular keyboard! even though they are mostly seen on phones, not on computers.
+        <br>however, it's your turn now! i'm not saying you're going to become the best T9 typer, but give it a shot! for equality's sake, you have to use both with your mouse or the touch, not your physical keyboard. (like you were on a smartphone).<br>
+
+        <input type="text" id="q-box" name="q-box" placeholder="QWERTY text will go here">
+        <input type="text" id="t-box" name="t-box" placeholder="T9 text will go here">
+
+        <span class="keyboards">
+            <span class="keyboard-panel qwerty-panel">
+                <span class="kb-title">QWERTY keyboard</span>
+                <span class="kb" id="qwerty-kb" role="group" aria-label="QWERTY keyboard"></span>
+            </span>
+            <span class="keyboard-panel t9-panel">
+                <span class="kb-title">T9 keyboard</span>
+                <span class="t9-display" id="t9-display" aria-live="polite">&mdash;</span>
+                <span class="kb t9-kb" id="t9-kb" role="group" aria-label="T9 keyboard"></span>
+            </span>
+        </span>
+    </p>
+
+    <h3>unit 5 - statistics to break misbeliefs</h3>
+    <p>whilst i could probably brag about an hour about advantages or whataver, i decided to pick three main statistics to give you;</p>
+    <p>1. "nobody uses t9/flick typing anymore": a survey by NTT docomo (a japanese carrier) in 2024 concluded that 49% overall still use flick input, being 68% of teens, 65% in their 20s, and 36% of people in their 70s.
+        that is quite unexpected for a technology considered "old", that we could think only used by seniors! the survey was conducted across 5700 smartphone users, ranging from ages 15-79.</p>
+        <figure class="ntt-figure">
+            <img class="ntt-chart" src="ntt_chart.png" alt="NTT Docomo's survey translated in English">
+            <figcaption class="jp-chart-source">source: <a href="https://www.moba-ken.jp/publications/pdf/summary_smartphone_user_behavior.pdf#page=32">NTT Docomo Mobile Society Research Institute - 2024 Smartphone User Behavior Survey</a>. translated from japanese to english by myself</figcaption>
+        </figure>
+    <p>2. "typing on a phone is slower than a PC": a 2021 study had 17 high school students type a 118 character text: they typed it in about 119 seconds on a phone, compared to 221 seconds on a desktop, showing a 59 vs 33 character per minute difference.
+        whilst this is done on a very small sample, it still shows the idea that typing on a phone is relevant. (source: <a href="https://www.jstage.jst.go.jp/article/jjet/44/Suppl./44_S44015/_article/-char/ja">Japan Science and Technology Agency - J-STAGE</a>)
+    </p>
+    <p>3. "T9 is irrelevant and slow": a lot of projects have emerged looking to optimize the t9 keyboard by proposing new key arrangements and other algorithms, showing a sort of interest in the subject!
+        we can for example quote <a href="https://torvaney.github.io/projects/t9-optimised">torvaney's project of optimising the keyboard</a>, or the <a href="https://par.nsf.gov/servlets/purl/10093188">study published in the NSF by a group of high school students</a>.
+    </p>
+    <figure class="ntt-figure">
+        <img class="ntt-chart" src="optimal-t9.png" alt="Optimal T9 project: a project aiming to make a better T9 keyboard by a group of high schoolers">
+        <figcaption class="jp-chart-source">source: <a href="https://par.nsf.gov/servlets/purl/10093188#page=7">Optimal-T9, a project aiming to make a better T9 keyboard for smaller devices, by high schoolers and university students.</a></figcaption>
+    </figure>
+    <p><br>overall, even though the T9 keyboard days are long gone, we are far from being at a complete loss of it's existence to this day, as long as you're willing to open the scope further!</p>
+
+    <div class="footer">
+        <p>a project brought to you by <a href="https://lolodotzip.me">lolodotzip</a>
+        <br>(c) <a href="https://github.com/lonersoft">Loners can Make Software</a> - 2026, <a href="https://raw.githubusercontent.com/Lolo280374/explorables-vocaloid/refs/heads/main/LICENSE">MIT licensed</a>
+        <br>see you on <a href="https://github.com/Lolo280374/explorables-vocaloid">github!</a>
+        </p>
+	</div>
+</body>
+<script src="script.js"></script>
+</html>
